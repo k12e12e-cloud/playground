@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "환영합니다!"
             }
+          },
+          {
+            "id": "905e44f99d98f528",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "무제.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "무제"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "1f3d07465b8c71af",
@@ -113,7 +128,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "무제.base",
+                "file": "무제.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -132,12 +147,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "무제.base",
+                "file": "환영합니다!.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "무제 의 나가는 링크"
+              "title": "환영합니다! 의 나가는 링크"
             }
           },
           {
@@ -175,21 +190,20 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "무제.base",
+                "file": "환영합니다!.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "무제 의 개요"
+              "title": "환영합니다! 의 개요"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -199,13 +213,16 @@
       "daily-notes:오늘의 일일 노트 열기": false,
       "templates:템플릿 삽입": false,
       "command-palette:명령어 팔레트 열기": false,
-      "bases:새 베이스 생성하기": false
+      "bases:새 베이스 생성하기": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "aa40bd8b0a06d351",
+  "active": "905e44f99d98f528",
   "lastOpenFiles": [
-    "환영합니다!.md",
     "무제.base",
+    "무제.md",
+    "내가 만들기 세상.md",
+    "환영합니다!.md",
     "create a link.md"
   ]
 }
